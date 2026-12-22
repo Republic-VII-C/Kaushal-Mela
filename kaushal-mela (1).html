@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#8e1b4a">
+<title>Kaushal Mela 2026–27 | Kaushalverse</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#1d1b3a;background:#fff8ec radial-gradient(#f3dfc0 1.2px,transparent 1.3px);background-size:22px 22px;line-height:1.45;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px}
+.bunting{height:30px;background:linear-gradient(135deg,transparent 50%,#e4477a 0) 0 0/30px 30px,linear-gradient(225deg,transparent 50%,#e4477a 0) 0 0/30px 30px;border-top:4px solid #8e1b4a}
+.bunting.alt{filter:hue-rotate(160deg);height:14px;background-size:14px 14px;border:0}
+header{text-align:center;padding:18px 0 8px}
+.ribbon{display:inline-block;background:#8e1b4a;color:#fff;padding:10px 22px;border-radius:14px;border:3px double #ffd76a;box-shadow:0 6px 0 #5d0f30}
+h1{font-size:clamp(1.5rem,7vw,2.8rem);line-height:1.15}
+.tag{margin-top:16px;font-weight:700;color:#8e1b4a;letter-spacing:.5px}
+.tag b{display:block;font-size:clamp(1.3rem,6vw,2rem);letter-spacing:4px}
+.hint{margin:6px 0 14px;font-size:.95rem}
+
+/* map */
+.map{display:grid;grid-template-columns:minmax(34px,.34fr) repeat(3,minmax(0,1fr));grid-template-rows:auto minmax(88px,auto) repeat(2,minmax(88px,auto)) auto auto;gap:5px;background:#eef7e4;border:3px solid #15295a;border-radius:20px;padding:8px}
+.gate{background:#8e1b4a;color:#fff;border-radius:40px 40px 8px 8px;text-align:center;padding:10px 6px 6px;font-weight:700;font-size:clamp(.75rem,3vw,1rem);border-bottom:5px solid #d99a2b}
+.g3{grid-area:1/1/2/3;justify-self:start;min-width:105px}
+.path{background:#f8dfc4;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:700;color:#8e1b4a}
+.pv{grid-area:2/1/6/2;flex-direction:column}
+.pv span{writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:3px}
+.ph{grid-area:5/2/6/5;padding:9px 6px;justify-content:space-between}
+.arrow{animation:flow 1.4s infinite ease-in-out}
+.pv .arrow{animation-name:flowv}
+@keyframes flow{50%{transform:translateX(6px)}}
+@keyframes flowv{50%{transform:translateY(6px)}}
+.zone{border:2px solid var(--d);background:var(--c);border-radius:12px;padding:8px 3px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 4px 0 var(--d);transition:transform .15s;position:relative;min-width:0}
+.zone:hover{transform:translateY(-3px)}
+.zone:active{transform:translateY(3px);box-shadow:none}
+.zone .ico{font-size:clamp(1.3rem,6vw,2.2rem)}
+.zone strong{font-family:Georgia,serif;font-size:clamp(.85rem,3.6vw,1.25rem)}
+.zone span.n{font-size:clamp(.66rem,2.8vw,.95rem);line-height:1.2}
+.court{grid-area:3/2/5/4;border:2px dashed #c9a26b;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;background:#fffaf0}
+.court .big{font-size:clamp(2rem,11vw,4rem);animation:sway 3s infinite ease-in-out}
+@keyframes sway{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.bottom{grid-area:6/2/7/5;display:grid;grid-template-columns:2fr 1fr;gap:5px}
+.stage{background:#e9c6f2;border:2px solid #5b2169;border-left:12px solid #a32150;border-right:12px solid #a32150;border-radius:10px;display:grid;place-items:center;min-height:70px;font:700 clamp(1.2rem,6vw,2rem) Georgia,serif}
+.g6{align-self:start;display:flex;flex-direction:column;justify-content:center}
+
+.passport{background:#fff;border:2px dashed #8e1b4a;border-radius:16px;padding:10px 12px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.passport small{display:block}
+.stamps{display:flex;gap:6px}
+.stamp{width:36px;height:36px;border-radius:50%;border:2px dashed #b9a9b0;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#9b8a92}
+.stamp.on{background:var(--c);border:2px solid var(--d);color:var(--d);transform:rotate(-12deg);animation:pop .4s}
+@keyframes pop{from{transform:scale(2) rotate(20deg);opacity:0}}
+.zone.seen::after{content:"✓";position:absolute;top:-7px;right:-5px;width:22px;height:22px;border-radius:50%;background:var(--d);color:#fff;font-size:.8rem;display:grid;place-items:center}
+h2{margin:26px 0 10px;font-size:1.35rem;color:#8e1b4a}
+.search{width:100%;padding:13px 18px;border-radius:40px;border:2px solid #8e1b4a;background:#fff;font-size:16px}
+.results,.cards{display:grid;gap:10px;margin-top:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{text-align:left;border:0;border-left:8px solid var(--d);background:#fff;border-radius:12px;padding:12px;box-shadow:0 3px 10px #0001;display:flex;gap:12px;align-items:center}
+.card .ico{font-size:1.8rem}
+.card small{display:block;color:#555}
+footer{text-align:center;padding:30px 14px 20px;font-size:.9rem;color:#8e1b4a}
+
+/* zone view */
+.view{position:fixed;inset:0;z-index:10;background:var(--c);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;display:none}
+.view.open{display:block;animation:up .3s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.bar{position:sticky;top:0;z-index:2;background:var(--d);color:#fff;display:flex;justify-content:space-between;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px}
+.bar button,.nav button{background:#fff;color:#1d1b3a;border:0;border-radius:30px;padding:9px 16px;font-weight:700}
+.hero{text-align:center;padding:20px 0 14px}
+.hero .ico{font-size:3.4rem}
+.hero h2{margin:4px 0 10px;color:var(--d);font-size:clamp(1.5rem,7vw,2.3rem)}
+.coord{display:inline-block;background:#fff;border:2px solid var(--d);border-radius:30px;padding:6px 16px;font-weight:700}
+.stalls{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.stall{background:#fff;border-radius:18px;overflow:hidden;border:2px solid var(--d)}
+.stall h3{background:var(--d);color:#fff;padding:11px 14px;font-size:1.08rem;display:flex;gap:10px;align-items:center}
+.num{background:#ffd76a;color:#1d1b3a;border-radius:20px;padding:2px 10px;font-size:.8rem;white-space:nowrap}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
+.tables div{background:var(--c);border-radius:12px;padding:8px 10px;font-size:.9rem;min-width:0;overflow-wrap:break-word}
+.tables h4{color:var(--d);margin-bottom:4px}
+.tables ul{padding-left:15px}
+.act{padding:0 14px 14px;font-size:.92rem}
+.stall{scroll-margin-top:70px}
+.stall.flash{animation:flash 1.2s 2}
+@keyframes flash{50%{box-shadow:0 0 0 7px #f2a900}}
+.box{background:#fff;border-radius:18px;padding:14px 16px;margin-top:16px}
+.box ul{padding-left:18px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips span{background:var(--c);border:1px solid var(--d);border-radius:20px;padding:3px 12px;font-size:.88rem}
+.nav{display:flex;justify-content:space-between;gap:10px;padding:18px 0 30px}
+.nav button{border:2px solid var(--d)}
+.confetti{position:fixed;top:-12px;width:9px;height:14px;z-index:30;pointer-events:none;animation:fall 2.8s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@media(max-width:360px){.tables{grid-template-columns:1fr}.wrap{padding:0 8px}.stamp{width:30px;height:30px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bunting"></div>
+<main class="wrap">
+  <header>
+    <div class="ribbon"><h1>Kaushal Mela 2026–27</h1></div>
+    <p class="tag"><b>KAUSHALVERSE</b>Imagine. Innovate. Impact.</p>
+    <p class="hint">👆 👆 Tap any zone on the map to see what’s inside</p>
+  </header>
+
+  <section class="passport" aria-live="polite">
+    <div><strong class="serif">🎫 My Mela Passport</strong><small id="progress"></small></div>
+    <div class="stamps" id="stamps"></div>
+  </section>
+
+  <nav class="map" id="map" aria-label="Mela layout map">
+    <div class="gate g3">⛩️ Gate No. 3</div>
+    <div class="path pv" aria-hidden="true"><i class="arrow">▼</i><span>Passage</span><i class="arrow">▼</i></div>
+    <div class="court"><div class="big">🎪</div><strong class="serif">Kaushal Mela</strong><small>Welcome! Visit all 5 zones to fill your passport.</small></div>
+    <div class="path ph" aria-hidden="true"><i class="arrow">▶</i><i class="arrow">▶</i><span>Passage</span><i class="arrow">▶</i><i class="arrow">▶</i></div>
+    <div class="bottom">
+      <div class="stage">🎭 Stage</div>
+      <div class="gate g6">Entry<br>Gate No. 1</div>
+    </div>
+  </nav>
+
+  <h2>🔍 What would you like to see?</h2>
+  <input class="search" id="search" type="search" placeholder="Try “pottery” or “candles”" aria-label="Search stalls and activities">
+  <div class="results" id="results" aria-live="polite"></div>
+
+  <h2>🗂️ Explore the zones</h2>
+  <div class="cards" id="cards"></div>
+</main>
+<footer>Kaushal Mela 2026–27 • Learning by making ✨</footer>
+<div class="bunting alt"></div>
+
+<div class="view" id="view" role="dialog" aria-modal="true" aria-labelledby="ztitle" tabindex="-1"></div>
+
+<script>
+const ZONES=[
+{r:"I",coord:"Ms Shalu",high:["Live artistic skill demonstrations", "Traditional craft meets contemporary design", "Student-made products and premium presentation"],skills:["Creativity", "Fine motor skills", "Design", "Visual expression", "Craftsmanship"],name:"The Artisan’s Atelier",ico:"🎨",c:"#ffe3ea",d:"#a8234f",pos:"4/4",
+stalls:[
+[1,"The Living Canvas",["Live canvas painting","Palette knife art","Texture art"],["Mythology and folk-art gallery","Coffee painting","Collaborative mural"],"Live painting, mural creation, folk-art display."],
+[2,"Hooked on Creativity",["Crochet bouquets","Amigurumi toys","Yarn flowers"],["Crochet bags","Coasters","Bookmarks","Accessories"],"Basic stitches, handmade crochet collection."],
+[3,"Henna Heritage",["Arabic, geometric, floral, mandala mehendi designs"],["Live mehendi demonstration","Pattern practice sheets","Design catalogue"],"Cone handling, symmetry and pattern design."],
+[4,"Earth & Elegance",["Clay jewellery","Terracotta décor","Clay magnets"],["Mini pottery","Sculpting demo","Miniature clay art"],"Moulding, shaping, texturing and finishing."]]},
+{r:"II",coord:"Ms Karuna",high:["Nature-based skill demonstrations", "Traditional wisdom meets science", "Sustainable wellness products"],skills:["Observation", "Experimentation", "Sustainability", "Product design", "Sensory exploration"],name:"Roots & Remedies",ico:"🌿",c:"#e2f6dc",d:"#23662f",pos:"3/4",
+stalls:[
+[5,"The Ayurveda Apothecary",["Herbal oils","Medicinal herbs","Botanical powders"],["Cream preparation demo","Ingredient labelling","Herbal wellness display"],"Herb identification, oil infusion and product presentation."],
+[6,"Nature’s Palette",["Natural dye display","Eco-printed fabrics","Leaf impressions"],["Colour extraction","Block printing","Botanical printing"],"Natural colours from flowers, leaves and kitchen ingredients."],
+[7,"The Pocket Farm",["Microgreens","Hydroponics","Terrariums"],["Self-watering planters","Seed bank","Kitchen gardening"],"Plant care, growing systems and urban farming ideas."],
+[8,"The Aroma Atelier",["Scented candles","Wax sachets","Aromatic products"],["Potpourri","Fragrance sachets","Decorative packaging"],"Fragrance blending, candle aesthetics and aroma products."]]},
+{r:"III",coord:"Ms Priya",high:["Repair and reuse demonstrations", "Waste to useful products", "Sustainable student-made creations"],skills:["Resourcefulness", "Repair", "Upcycling", "Recycling", "Craftsmanship"],name:"Reimagine & Reinvent",ico:"♻️",c:"#fff0cc",d:"#8a5300",pos:"2/4",
+stalls:[
+[9,"The Repair Café",["Book restoration","Toy repair","Visible mending"],["Button & zipper repair","Fabric fixing","Before-after display"],"Repair skills, maintenance and giving objects a second life."],
+[10,"ReWear – The Upcycled Fashion House",["Denim bags","Patchwork fashion","Fabric jewellery"],["Painted garments","Scrap accessories","Redesigned clothing"],"Upcycling old clothes into trendy usable products."],
+[11,"The Paper Rebirth Factory",["Seed paper","Handmade sheets","Botanical bookmarks"],["Journals","Greeting cards","Eco stationery"],"Paper pulping, pressing and transforming waste into stationery."],
+[12,"The Wood & Wonder Studio",["Desk organisers","Bamboo crafts","Wooden utility items"],["Mini furniture","Phone stands","Key holders"],"Measuring, assembling and crafting functional wooden products."]]},
+{r:"IV",coord:"Mr Sandeep",high:["Hands-on innovation displays", "Mythology + science integration", "Functional and visual inventions"],skills:["Engineering", "Biomimicry", "Geometry", "Innovation", "Design thinking"],name:"The Inventors’ District",ico:"⚙️",c:"#dcefff",d:"#14528a",pos:"2/3",
+stalls:[
+[13,"The Motion Factory",["Mechanical automata","Gear toys","Moving sculptures"],["Hydraulic models","Chain reaction ideas","Crank mechanisms"],"Motion, mechanisms, linkages and model explanation."],
+[14,"Nature’s Patent Office",["Honeycomb structures","Lotus-inspired ideas","Seed-inspired designs"],["Biomimicry models","Vishwakarma corner","Bridge structures"],"Nature-inspired invention and simple engineering design."],
+[15,"Beyond the Visible",["Shadow art","Optical illusions","Perspective art"],["Kathasutra shadow theatre","Light experiments","Puppet display"],"Exploring light, shadow, geometry and mythological storytelling."],
+[16,"LUMINA – The Light & Design Studio",["Origami lampshades","Geometric lanterns","Paper lights"],["Bottle art","Decor lamps","Illuminated installations"],"Designing safe decorative lights and learning form, symmetry and glow."]]},
+{r:"V",coord:"Ms Kamna",high:["Visitor hands-on participation", "Quick skill-based activities", "Take-home personalised creations"],skills:["Creativity", "Collaboration", "Personalisation", "Rapid prototyping", "Confidence"],name:"The Experience Arena",ico:"✂️",c:"#efe0ff",d:"#62279a",pos:"2/2",tag:"Live DIY",
+stalls:[
+[17,"The Charm Bar",["Bracelets","Name keychains","Bag charms"],["Beaded bookmarks","Friendship bands","Personalised accessories"],"Bead selection, assembling and personalisation."],
+[18,"Craft Your Own – DIY Studio",["Fabric painting","Tote bag design","Block printing"],["Stencil printing","Fabric bookmarks","Personalised pouches"],"Fabric-based art using colour, print and pattern."],
+[19,"Blend & Bloom",["Potpourri","Fragrance sachets","Dried flower arrangements"],["Floral bookmarks","Botanical keepsakes","Gift-ready packaging"],"Blending fragrance, arranging flowers and making keepsakes."],
+[20,"The Mystery Box Buildathon",["Challenge cards","Material kits","Prompt box"],["Quick prototypes","Useful models","Creative problem-solving"],"Timed making challenge using surprise materials."]]}
+];
+
+const $=id=>document.getElementById(id);
+const view=$("view");
+const KEY="kaushalMela2627";
+let seen=[], lastFocus=null, openedHere=false;
+try{seen=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+
+const colors=z=>`--c:${z.c};--d:${z.d}`;
+ZONES.forEach((z,i)=>{
+  const [row,col]=z.pos.split("/");
+  $("map").insertAdjacentHTML("beforeend",
+    `<button class="zone" data-z="${i}" style="${colors(z)};grid-row:${row};grid-column:${col}"><span class="ico" aria-hidden="true">${z.ico}</span><strong>Zone ${z.r}</strong><span class="n">${z.name}</span></button>`);
+  $("cards").insertAdjacentHTML("beforeend",
+    `<button class="card" data-z="${i}" style="${colors(z)}"><span class="ico" aria-hidden="true">${z.ico}</span><span><strong>Zone ${z.r}: ${z.name}</strong><small>${z.high[0]}</small></span></button>`);
+});
+
+function passport(){
+  $("stamps").innerHTML=ZONES.map((z,i)=>`<span class="stamp ${seen.includes(i)?"on":""}" style="${colors(z)}">${z.r}</span>`).join("");
+  $("progress").textContent=seen.length===5?"🏆 You explored every zone!":`${seen.length} of 5 zones explored`;
+  document.querySelectorAll(".zone").forEach(b=>b.classList.toggle("seen",seen.includes(+b.dataset.z)));
+}
+
+function confetti(){
+  for(let i=0;i<60;i++){
+    const p=document.createElement("i");
+    p.className="confetti";
+    p.style.cssText=`left:${Math.random()*100}vw;background:hsl(${Math.random()*360} 80% 55%);animation-delay:${Math.random()}s`;
+    document.body.appendChild(p);
+    setTimeout(()=>p.remove(),4000);
+  }
+}
+
+const list=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+
+function render(){
+  const m=location.hash.match(/^#zone-([1-5])(?:-stall-(\d+))?$/);
+  const background=document.querySelectorAll("body>main,body>footer");
+  if(!m){
+    view.classList.remove("open");
+    document.body.style.overflow="";
+    background.forEach(e=>e.inert=false);
+    if(lastFocus) lastFocus.focus({preventScroll:true});
+    return;
+  }
+  const i=m[1]-1, z=ZONES[i], prev=(i+4)%5, next=(i+1)%5;
+  view.style.cssText=colors(z);
+  view.innerHTML=`
+  <div class="bar"><button data-close>← Map</button><button data-share>🔗 Share</button></div>
+  <div class="wrap">
+    <div class="hero"><div class="ico" aria-hidden="true">${z.ico}</div>
+      <h2 id="ztitle">Zone ${z.r} – ${z.name}${z.tag?` (${z.tag})`:""}</h2>
+      <span class="coord">👩‍🏫 Teacher Coordinator: ${z.coord}</span></div>
+    <div class="stalls">${z.stalls.map(s=>`
+      <article class="stall" id="stall-${s[0]}"><h3>${s[1]}</h3>
+        <div class="tables"><div><h4>Table 1</h4>${list(s[2])}</div><div><h4>Table 2</h4>${list(s[3])}</div></div>
+        <p class="act">🎯 <b>Things to see and do:</b> ${s[4]}</p></article>`).join("")}
+    </div>
+    <div class="box"><h3>✨ Zone Highlights</h3>${list(z.high)}<h3>⭐ Skills on show</h3><div class="chips">${z.skills.map(s=>`<span>${s}</span>`).join("")}</div></div>
+    <div class="nav"><button data-go="${prev}">← Zone ${ZONES[prev].r}</button><button data-go="${next}">Zone ${ZONES[next].r} →</button></div>
+  </div>`;
+  view.classList.add("open");
+  view.scrollTop=0;
+  view.focus({preventScroll:true});
+  document.body.style.overflow="hidden";
+  background.forEach(e=>e.inert=true);
+
+  if(!seen.includes(i)){
+    seen.push(i);
+    try{localStorage.setItem(KEY,JSON.stringify(seen))}catch(e){}
+    passport();
+    if(seen.length===5) confetti();
+  }
+  if(m[2]){
+    const el=$("stall-"+m[2]);
+    if(el){el.scrollIntoView({block:"start"});el.classList.add("flash")}
+  }
+}
+
+function open(hash){lastFocus=document.activeElement;openedHere=true;location.hash=hash}
+function swap(i){history.replaceState(null,"",`#zone-${i+1}`);render()}
+function close(){
+  if(openedHere){openedHere=false;history.back()}
+  else{history.replaceState(null,"",location.pathname+location.search);render()}
+}
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");
+  if(!b) return;
+  if(b.dataset.z!==undefined) open(`zone-${+b.dataset.z+1}${b.dataset.s?`-stall-${b.dataset.s}`:""}`);
+  else if(b.dataset.go!==undefined) swap(+b.dataset.go);
+  else if(b.hasAttribute("data-close")) close();
+  else if(b.hasAttribute("data-share")){
+    if(navigator.share) navigator.share({title:"Kaushal Mela 2026–27",url:location.href}).catch(()=>{});
+    else if(navigator.clipboard) navigator.clipboard.writeText(location.href).then(()=>b.textContent="✓ Link copied");
+  }
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&view.classList.contains("open"))close()});
+
+$("search").addEventListener("input",e=>{
+  const q=e.target.value.trim().toLowerCase();
+  if(!q){$("results").innerHTML="";return}
+  let html="";
+  ZONES.forEach((z,i)=>z.stalls.forEach(s=>{
+    const text=[s[1],...s[2],...s[3],s[4]].join(" ").toLowerCase();
+    if(text.includes(q)) html+=`<button class="card" data-z="${i}" data-s="${s[0]}" style="${colors(z)}"><span class="ico" aria-hidden="true">${z.ico}</span><span><strong>${s[1]}</strong><small>Zone ${z.r} • ${z.name}</small></span></button>`;
+  }));
+  $("results").innerHTML=html||"<p>Nothing found. Try another word.</p>";
+});
+
+window.addEventListener("hashchange",render);
+passport();
+render();
+</script>
+</body>
+</html>
